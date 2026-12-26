@@ -1,1 +1,3 @@
-checkpoints_DAE
+checkpoints_DAE/
+data/
+.ipynb_checkpoints/
